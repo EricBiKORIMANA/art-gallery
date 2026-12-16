@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f5f0e6;
+  --color-card: #fffdf8;
+  --color-ink: #211c16;
+  --color-muted: #756b5d;
+  --color-line: #ddd2c0;
+  --color-accent: #a8442a;
+  --color-accent-dark: #86331d;
+  --color-ok: #2f6b45;
+  --color-warn: #9a6a00;
+  --color-bad: #a12b2b;
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Work Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+  }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+.Toastify__toast { font-family: var(--font-sans); font-size: 14px; }
